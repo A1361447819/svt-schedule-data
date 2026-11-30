@@ -30462,10 +30462,133 @@
     ],
     "2026-11-09": [
       {
+        "title": "💎 [MINITEEN] SNOW with MINITEEN | Ready for the Snow? ❄️",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 Disney+《没想到一张卡片就能动摇友谊？》出演预告",
+        "type": "variety",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": "12月18日首播，共12期"
+      },
+      {
+        "title": "🍒🐶 NUTRL更新「🍻」",
+        "type": "brand",
+        "members": [
+          "scoups",
+          "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - TAIPEI 演出售票指南",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 STAN:A更新 #STAN_SEVENTEEN | Behind Photos 💌",
+        "type": "media",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 WVS更新 [17contact] SPECIAL FAN PARTY Behind 📸",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新「他们的声音礼物，抢先送达~ 11月10日17:00上线」",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 Pinterest更新 TWINCORE",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 XCSS更新「#电影重生2 苏诚踏过血肉迎来新生」",
+        "type": "official",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 [HOSHI TAMTAM] Weekly Hoshi #59",
+        "type": "official",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐶 《MEN’S NON-NO》12月增刊号发行",
         "type": "magazine",
         "members": [
           "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ 《MEN'S NON-NO》12月刊画报采访",
+        "type": "magazine",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ MENSNONNOJP更新「DK Solo封面问候视频」",
+        "type": "magazine",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 BOO Right Back Coming Soon",
+        "type": "official",
+        "members": [
+          "seungkwan"
         ],
         "time": "",
         "note": ""
@@ -32371,6 +32494,24 @@
       },
       {
         "title": "🍊 官方INS更新「《问号(Question Mark)》❔」",
+        "type": "official",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 《新人教练金软景2》",
+        "type": "variety",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 官推更新 [17'S 胜宽] 261108 #新人教练金软景2",
         "type": "official",
         "members": [
           "seungkwan"
@@ -35132,5 +35273,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T11:27:56.590Z"
+  "updatedAt": "2026-11-30T11:33:32.233Z"
 }
