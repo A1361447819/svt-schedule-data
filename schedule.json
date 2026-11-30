@@ -30093,6 +30093,15 @@
         ],
         "time": "",
         "note": ""
+      },
+      {
+        "title": "🐻‍❄️ treelikeswater更新「📸」",
+        "type": "other",
+        "members": [
+          "vernon"
+        ],
+        "time": "",
+        "note": ""
       }
     ],
     "2026-11-21": [
@@ -34358,6 +34367,18 @@
         "time": "17:00",
         "note": ""
       }
+    ],
+    "2026-11-14": [
+      {
+        "title": "🐰🦌 JxJ 1st Mini Album《DREAMSCAPE》北京线下签名会",
+        "type": "collab",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -34366,5 +34387,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T10:42:22.646Z"
+  "updatedAt": "2026-11-30T10:45:30.504Z"
 }
