@@ -32518,6 +32518,33 @@
     ],
     "2026-11-04": [
       {
+        "title": "💎 官推更新 [17'S] SEVENTEEN之所以是一个真正庞大家族的原因 <WHO ARE YOU?>🤔💭",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 [GGOYO-ILER] EP165 🤫",
+        "type": "official",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 INS更新「🖤」",
+        "type": "ins",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐰🦌 JxJ 1st Mini Album《DREAMSCAPE》一直娱线上签名会",
         "type": "collab",
         "members": [
@@ -32526,6 +32553,90 @@
         ],
         "time": "17:00",
         "note": ""
+      },
+      {
+        "title": "🐰🦌 [SEVENTEEN's SNAPSHOOT] EP90 报出Best Friend的名字",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 MCD幕后花絮 提到了小灿送的应援咖啡车～",
+        "type": "other",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 MCD幕后花絮 哈特哈特🫶🏻",
+        "type": "other",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 INS更新「#广告 TOM FORD Beauty」",
+        "type": "ins",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 Wfirst更新「W GALA采访」",
+        "type": "magazine",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 XCSS更新「#W中文版年度盛典 上台前的10分钟」",
+        "type": "official",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 W中文版更新「探索未知，徐明浩永远在路上」",
+        "type": "magazine",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ brothersspace更新 Baseline 2026 AW Collection",
+        "type": "brand",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 《大逃脱：都市怪谈》官方预告&海报",
+        "type": "variety",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": "12月2日首播"
       }
     ],
     "2026-10-21": [
@@ -34524,5 +34635,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T10:48:28.796Z"
+  "updatedAt": "2026-11-30T10:57:04.085Z"
 }
