@@ -5474,6 +5474,15 @@
         "note": ""
       },
       {
+        "title": "⚔️ brothersspace更新 Baseline 2026 AW Collection",
+        "type": "brand",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🦦 WVS更新「忠诚🫡 我是训练兵李灿」",
         "type": "wvs",
         "members": [
@@ -32222,6 +32231,51 @@
     ],
     "2026-11-08": [
       {
+        "title": "🍒 WVS更新「棒球...三星 加油....」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 WVS更新「好紧张....怎么回事」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 三星狮队开球",
+        "type": "collab",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 官推更新 [17'S Coups] 261108 KBO 韩国系列赛",
+        "type": "official",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 WVS更新「不是胜利精灵 是夺冠精灵」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐰🦌 JxJ 1st Mini Album《DREAMSCAPE》发售纪念 SPECIAL FAN PARTY",
         "type": "collab",
         "members": [
@@ -32229,6 +32283,99 @@
           "joshua"
         ],
         "time": "16:00",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新「音乐惊喜 11月10日17:00上线」",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 直播",
+        "type": "vlive",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新「12oclock with CARAT 🩷🩵 #JxJ」",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 XCSS更新「#电影重生2 苏诚生日快乐」",
+        "type": "official",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS更新「故里今昔」",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS STORY更新「故里今昔」",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 WVS更新「🎂」",
+        "type": "wvs",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 dy更新「咱们上东北呗，回家瞅瞅」",
+        "type": "tiktok",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 WVS更新「克拉们 过得好吗! 今天8点会上传Challenge」",
+        "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 官方INS更新「《问号(Question Mark)》❔」",
+        "type": "official",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
         "note": ""
       }
     ],
@@ -34985,5 +35132,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T11:21:00.398Z"
+  "updatedAt": "2026-11-30T11:27:56.590Z"
 }
