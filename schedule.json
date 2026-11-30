@@ -32514,6 +32514,90 @@
         ],
         "time": "18:00",
         "note": ""
+      },
+      {
+        "title": "🐰 sw19更新「净汉的Midnight」",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 STAN:A更新「[先公开] 净汉坚称的Joshua官方定位是?」",
+        "type": "media",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新「let's try the JxJ 12 SECONDS CHALLENGE 🕛 #JxJ」",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 TWS更新「CallMyName Challenge with SEVENTEEN 净汉」",
+        "type": "tiktok",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 Vogue Korea更新「#VogueDigitalCover TOM FORD BEAUTY with JOSHUA」①",
+        "type": "magazine",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 Vogue Korea更新「#VogueDigitalCover TOM FORD BEAUTY with JOSHUA」②",
+        "type": "magazine",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 INS更新「TOM FORD 🩵」",
+        "type": "ins",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ 日推更新「《MEN'S NON-NO》12月刊增刊封面🖤」",
+        "type": "magazine",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 DK & JEONGHAN'S \"NO-CLUE\" TRIP PHOTOBOOK Visualizer",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "PHOTOBOOK 2026.11.30发行"
       }
     ],
     "2026-11-04": [
@@ -34635,5 +34719,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T10:57:04.085Z"
+  "updatedAt": "2026-11-30T10:59:22.234Z"
 }
