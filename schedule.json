@@ -5327,6 +5327,15 @@
         ],
         "time": "",
         "note": "생일 축하해요!"
+      },
+      {
+        "title": "🐸 WVS更新「🐸HAPPY_THE8_DAY🐸」",
+        "type": "official",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
       }
     ],
     "2027-01-16": [
@@ -32502,6 +32511,15 @@
         ],
         "time": "",
         "note": ""
+      },
+      {
+        "title": "🐰 《惠's Club》",
+        "type": "variety",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "16:00",
+        "note": ""
       }
     ],
     "2026-11-05": [
@@ -34392,6 +34410,15 @@
     ],
     "2026-11-06": [
       {
+        "title": "🍒 RIMOWA香港活动预告",
+        "type": "brand",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐰🦌 STAN:A JxJ回归幕后花絮",
         "type": "media",
         "members": [
@@ -34400,6 +34427,80 @@
         ],
         "time": "19:00",
         "note": "Mnet Plus"
+      },
+      {
+        "title": "🐰 sw19更新「与净汉相伴的『AT MIDNIGHT』现场幕后花絮」",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 sw19更新「✨」",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 《惠's Club》播出预告",
+        "type": "variety",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 STAN:A更新",
+        "type": "media",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 INS更新「JxJ 📸」",
+        "type": "ins",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 小红书更新「JxJ 📸#xiaohongSHUA」",
+        "type": "xhs",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ brothersspace更新 Baseline 2026 AW Collection",
+        "type": "brand",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 DK & JEONGHAN'S \"NO-CLUE\" TRIP Official Teaser",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
       }
     ],
     "2026-11-02": [
@@ -34711,6 +34812,17 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-12": [
+      {
+        "title": "🍒 RIMOWA香港活动",
+        "type": "collab",
+        "members": [
+          "scoups"
+        ],
+        "time": "10:00",
+        "note": "尖沙咀海港城港威商场大堂II"
+      }
     ]
   },
   "customTypes": {},
@@ -34719,5 +34831,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T10:59:22.234Z"
+  "updatedAt": "2026-11-30T11:11:05.220Z"
 }
