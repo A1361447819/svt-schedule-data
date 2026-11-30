@@ -34310,6 +34310,15 @@
         "note": ""
       },
       {
+        "title": "🐶 UNOVE更新「💓」",
+        "type": "brand",
+        "members": [
+          "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "⚔️🐰 DK & JEONGHAN'S \"NO-CLUE\" TRIP 商品销售公告",
         "type": "official",
         "members": [
@@ -34359,12 +34368,140 @@
     ],
     "2026-11-03": [
       {
+        "title": "🍒 Esquire Korea更新 S.COUPS的《队长百科辞典》",
+        "type": "magazine",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 sw19更新「Midnight Ritual 与净汉相伴的午夜时光」",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 Sana的冰箱采访更新「未公开丨尴尬青涩的哈密瓜小绿屋时期🍈」",
+        "type": "variety",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 dy更新「漫步🚶」",
+        "type": "tiktok",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 INS STORY更新「⚡⚡⚡AUTOMATIC」",
+        "type": "ins",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 W中文版更新「后台直击｜黄金时代的风华，来自每一个鲜活的TA们」",
+        "type": "magazine",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 HAPPY THE 8 DAY BIRTHDAY MERCH. ver.6 公告",
+        "type": "official",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 dy更新「🔑🚪🤎#可可系」",
+        "type": "tiktok",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS更新「🖤」",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 微博更新「🖤」",
+        "type": "weibo",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 WVS更新「📸」",
+        "type": "wvs",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 DK & JEONGHAN'S \"NO-CLUE\" TRIP 问候视频",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ brothersspace更新 Baseline 2026 AW Collection 采访",
+        "type": "brand",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🦦 《AUTOMATIC》",
         "type": "musicrelease",
         "members": [
           "dino"
         ],
         "time": "17:00",
+        "note": ""
+      },
+      {
+        "title": "🦦 DINO 'AUTOMATIC' Performance Film",
+        "type": "official",
+        "members": [
+          "dino"
+        ],
+        "time": "",
         "note": ""
       }
     ],
@@ -34387,5 +34524,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T10:45:30.504Z"
+  "updatedAt": "2026-11-30T10:48:28.796Z"
 }
