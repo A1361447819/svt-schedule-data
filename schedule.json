@@ -5320,6 +5320,79 @@
     ],
     "2026-11-07": [
       {
+        "title": "🍒 WVS更新「天气变冷了好多呢! 大家小心别感冒哦」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 芭妮兰更新「🩵」",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 WVS更新「克拉们 都过得还好吗?!??」",
+        "type": "wvs",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新「全球品牌代言人&全新联名 即将登场 11.10」",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 Vogue Korea更新①",
+        "type": "magazine",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 Vogue Korea更新②",
+        "type": "magazine",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 INS更新「😆🚶🏻♂️🙌🏻」",
+        "type": "ins",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 微博更新「😆🚶🏻♂️🙌🏻」",
+        "type": "weibo",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐸 徐明浩 生日",
         "type": "birthday",
         "members": [
@@ -5333,6 +5406,78 @@
         "type": "official",
         "members": [
           "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 微博更新「我啊（WOA） #8music#」",
+        "type": "weibo",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 dy更新「吹个蜡烛 #可可系」",
+        "type": "tiktok",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 XCSS更新「徐明浩的一天 生日和每一天都快乐！」",
+        "type": "official",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 直播",
+        "type": "vlive",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 微博直播",
+        "type": "vlive",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 WVS更新 [FOR CARAT] HAPPY BIRTHDAY THE 8 🐸💎",
+        "type": "official",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 XCSS更新「#W GALA双城记年度盛典幕后」",
+        "type": "official",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 WVS更新「忠诚🫡 我是训练兵李灿」",
+        "type": "wvs",
+        "members": [
+          "dino"
         ],
         "time": "",
         "note": ""
@@ -34484,6 +34629,15 @@
         "note": ""
       },
       {
+        "title": "🦌 Vogue Korea更新「克拉岛舞蹈挑战幕后」",
+        "type": "magazine",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "⚔️ brothersspace更新 Baseline 2026 AW Collection",
         "type": "brand",
         "members": [
@@ -34831,5 +34985,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-11-30T11:11:05.220Z"
+  "updatedAt": "2026-11-30T11:21:00.398Z"
 }
