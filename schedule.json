@@ -37391,6 +37391,64 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-28": [
+      {
+        "title": "🍒 WVS更新「大家都过得好嘛」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 [HANISHUA] EP.2 DREAMPLATE",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 [17'S] #HANISHUA DREAMPLATE",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 《L'OFFICIEL JAPAN》WINTER 2026号画报采访",
+        "type": "magazine",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 WVS更新「顺利结束了所有训练」",
+        "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 《L'OFFICIEL JAPAN》WINTER 2026号数字版封面",
+        "type": "magazine",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -37399,5 +37457,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T11:05:18.821Z"
+  "updatedAt": "2026-12-01T11:08:44.099Z"
 }
