@@ -32503,6 +32503,16 @@
         "note": ""
       },
       {
+        "title": "🐰🦌 STAN:A更新「60秒填空采访💭」",
+        "type": "media",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐱 XCSS更新「#电影重生2 苏诚生日快乐」",
         "type": "official",
         "members": [
@@ -35348,6 +35358,131 @@
         "time": "10:00",
         "note": "尖沙咀海港城港威商场大堂II"
       }
+    ],
+    "2026-11-10": [
+      {
+        "title": "💎 [MINITEEN] SNOW with MINITEEN | Little Snow Friend ❄️",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 INS更新「💙🏆🥳」",
+        "type": "ins",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒🐶 NUTRL更新「📸」",
+        "type": "brand",
+        "members": [
+          "scoups",
+          "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 STAN:A更新「讨厌鬼的理由」",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新「ENYA MUSIC全球品牌代言人 JEONGHAN X JOSHUA见面啦」",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新「I need your love📱 #JxJ」",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新「🎸」",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 miim更新「[EXCLUSIVE] 净汉的脸必须仔细看才行 💕」",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 小红书更新「成为恩雅音乐全球品牌代言人 CYBER-G PRO「DREAMSCAPE」联名款智能吉他」",
+        "type": "xhs",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍚 bumzu更新「感谢李知勋兵长送来的圆寸头专用保暖帽」",
+        "type": "other",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ MENSNONNOJP更新「DK五种造型拍摄现场 📸」",
+        "type": "magazine",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ brothersspace更新「Baseline 2026 AW Collection 拍攝回顧📷✨」",
+        "type": "brand",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊🦦 [SVT Record] 宽尼灿尼去哪尼 | 谢谢哥哥们能来🩷💙| 去去就回🫡#31",
+        "type": "official",
+        "members": [
+          "seungkwan",
+          "dino"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -35356,5 +35491,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T01:25:35.403Z"
+  "updatedAt": "2026-12-01T01:27:00.843Z"
 }
