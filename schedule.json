@@ -5296,8 +5296,46 @@
         "note": ""
       },
       {
+        "title": "🐰 INS STORY更新「快点来呀」",
+        "type": "ins",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 madameFIGARO_jp更新",
+        "type": "magazine",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🦌 WVS更新「Woozi生日啦啊啊 生日快乐呀呀呀」",
         "type": "wvs",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 INS STORY更新「马上见面吧」",
+        "type": "ins",
         "members": [
           "joshua"
         ],
@@ -5350,6 +5388,42 @@
         "note": ""
       },
       {
+        "title": "🍚 WVS头像更新",
+        "type": "wvs",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍚 WVS更新「每年都能在克拉们的祝福中迎来生日」",
+        "type": "wvs",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍚 [WOO.ZIP] BIRTHDAY UNLOCKED ①",
+        "type": "official",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": "照片"
+      },
+      {
+        "title": "🍚 [WOO.ZIP] BIRTHDAY UNLOCKED ②",
+        "type": "official",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": "视频"
+      },
+      {
         "title": "🐸 WVS更新「生日快乐哟」",
         "type": "wvs",
         "members": [
@@ -5369,6 +5443,24 @@
       },
       {
         "title": "🍊 WVS更新「我们Woozi哥生日快乐呀」",
+        "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 INS更新「我会好去好回的」",
+        "type": "ins",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 WVS更新「很想我们克拉们 真的 真的..!!」",
         "type": "wvs",
         "members": [
           "seungkwan"
@@ -36757,5 +36849,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T10:34:10.305Z"
+  "updatedAt": "2026-12-01T10:40:23.066Z"
 }
