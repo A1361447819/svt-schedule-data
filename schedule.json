@@ -36964,6 +36964,140 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-24": [
+      {
+        "title": "💎 HYBE_MERCH更新",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "💎 泡泡玛特更新",
+        "type": "brand",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 [SVT Record] 净汉的 ON & OFF",
+        "type": "official",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰⚔️ DK & JEONGHAN'S \"NO-CLUE\" EP.2 Official Clip",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "dk"
+        ],
+        "time": "",
+        "note": "EP.2 11月26日19:00（北京时间）上线"
+      },
+      {
+        "title": "🐰🦌 nari_x_x_x_更新",
+        "type": "other",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 日推更新",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "山田凉介来到BELLUNA DOME观看JxJ演出"
+      },
+      {
+        "title": "🐰⚔️ DK & JEONGHAN'S \"NO-CLUE\" TRIP PHOTOBOOK Preview",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "dk"
+        ],
+        "time": "",
+        "note": "11月30日发行"
+      },
+      {
+        "title": "🐰🦌 TikTok更新",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - TAIPEI 追加演出公告",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "加场2027年1月8日，12月2日公售"
+      },
+      {
+        "title": "🐰 fns_kayousai更新",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "12月9日FNS歌谣祭第2夜与山田凉介演唱《Afterglow》"
+      },
+      {
+        "title": "🦌 FOPE活动",
+        "type": "collab",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 INS更新",
+        "type": "ins",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 K-Pop: The Debut更新",
+        "type": "other",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐻‍❄️ marithe_kr更新",
+        "type": "brand",
+        "members": [
+          "vernon"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -36972,5 +37106,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T10:45:06.695Z"
+  "updatedAt": "2026-12-01T10:48:48.071Z"
 }
