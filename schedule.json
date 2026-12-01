@@ -35310,6 +35310,15 @@
     ],
     "2026-11-12": [
       {
+        "title": "💎 [SEVENTEEN's SNAPSHOOT] EP91 软萌们的相遇",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🍒 RIMOWA香港活动",
         "type": "collab",
         "members": [
@@ -35317,6 +35326,98 @@
         ],
         "time": "10:00",
         "note": "尖沙咀海港城港威商场大堂II"
+      },
+      {
+        "title": "🍒 INS STORY更新",
+        "type": "ins",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 S.COUPS COOKSCOUPS | 自己也能包得很好篇",
+        "type": "official",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 RIMOWA更新",
+        "type": "brand",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 恩雅音乐更新",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 净汉将演唱《冬季恋歌》OST《My Memory》日语版",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 恩雅音乐更新",
+        "type": "brand",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 less_photo更新「《GQ Singapore》十月刊未公开照片」",
+        "type": "media",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 HYBE_MERCH更新",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "NO-CLUE TRIP 官方周边 商品公开 11月13日 10:00、开售 11月13日 12:00 Weverse Shop"
+      },
+      {
+        "title": "🍊 cross_bdmt_academy更新",
+        "type": "other",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
       }
     ],
     "2026-11-10": [
@@ -35611,6 +35712,17 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-26": [
+      {
+        "title": "🐰 《My Memory (Japanese Version)》发行",
+        "type": "musicrelease",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "11:00",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -35619,5 +35731,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T06:34:47.332Z"
+  "updatedAt": "2026-12-01T06:40:35.423Z"
 }
