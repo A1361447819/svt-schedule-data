@@ -37472,6 +37472,25 @@
         "note": "DREAMPLATE"
       },
       {
+        "title": "🐰🦌 恩雅音乐更新",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "ENYA MUSIC首尔快闪 12月3日-24日"
+      },
+      {
+        "title": "🐰 仁川机场出发",
+        "type": "airport",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "仁川国际机场第2航站楼，前往日本东京参加粉丝签售会"
+      },
+      {
         "title": "🐱 仁川机场出发",
         "type": "airport",
         "members": [
@@ -37534,6 +37553,98 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-30": [
+      {
+        "title": "🍒 《团结大会》播出预告",
+        "type": "variety",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": "12月25日19:35 tvN第1-2期连播"
+      },
+      {
+        "title": "🍒 定期杂谈会",
+        "type": "variety",
+        "members": [
+          "scoups"
+        ],
+        "time": "20:00",
+        "note": ""
+      },
+      {
+        "title": "🍒 ch_halfmoon更新",
+        "type": "other",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 eyemag更新",
+        "type": "media",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 WVS更新「澳门的Dress Code就定金色吧」",
+        "type": "wvs",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 金浦机场出发",
+        "type": "airport",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 [HOSHI TAMTAM] Weekly Hoshi #62",
+        "type": "official",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS更新",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 微博更新",
+        "type": "weibo",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐶 [MIN9YU:ON] 一碗搞定 | 醒酒方便面",
+        "type": "official",
+        "members": [
+          "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -37542,5 +37653,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T11:12:16.789Z"
+  "updatedAt": "2026-12-01T11:28:22.416Z"
 }
