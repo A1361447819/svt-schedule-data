@@ -33136,16 +33136,7 @@
         "note": ""
       },
       {
-        "title": "🍒 [GGOYO-ILER] EP165 🤫",
-        "type": "official",
-        "members": [
-          "scoups"
-        ],
-        "time": "",
-        "note": ""
-      },
-      {
-        "title": "🍒 INS更新「🖤」",
+        "title": "🍒 INS更新",
         "type": "ins",
         "members": [
           "scoups"
@@ -33246,6 +33237,13 @@
         ],
         "time": "",
         "note": "12月2日首播"
+      },
+      {
+        "title": "[GGOYO-ILER] EP165 🤫",
+        "type": "official",
+        "members": [],
+        "time": "",
+        "note": ""
       }
     ],
     "2026-10-21": [
@@ -35472,5 +35470,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T02:15:02.868Z"
+  "updatedAt": "2026-12-01T02:28:25.738Z"
 }
