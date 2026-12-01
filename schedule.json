@@ -35443,6 +35443,174 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-11": [
+      {
+        "title": "💎 [GGOYO-ILER] EP166 🤫",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "💎 hybe_merch更新「SNOW with MINITEEN Official Merch.」",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": "线下快闪店 11月20日-30日 首尔城东区；线上发售 11月26日 10:00 Weverse Shop"
+      },
+      {
+        "title": "💎 官推更新 [17'S] 夜深人静之时",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 WVS更新「明天时隔好久要见面了呢 在香港见哟~~」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 仁川机场出发 前往中国香港",
+        "type": "airport",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 WVS更新「S.COUPS '2026 KBO 韩国系列赛开球' Photo Sketch」",
+        "type": "official",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 INS更新「JXJ 😝」",
+        "type": "ins",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 小红书更新「JXJ 😝」",
+        "type": "xhs",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 JEONGHAN X JOSHUA (SEVENTEEN) - One plus one @ JOURNEY INTO [DREAMING] in INCHEON",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 INS STORY更新「💕❤️」",
+        "type": "ins",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 STAN:A更新「讨厌蟑螂的理由」",
+        "type": "variety",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS STORY更新",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS更新",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 WVS更新",
+        "type": "wvs",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 dailyfashion_news更新",
+        "type": "media",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 DK & JEONGHAN'S \"NO-CLUE\" TRIP Behind Cuts",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊🦦 新兵训练照公开",
+        "type": "other",
+        "members": [
+          "seungkwan",
+          "dino"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -35451,5 +35619,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T06:18:02.014Z"
+  "updatedAt": "2026-12-01T06:34:47.332Z"
 }
