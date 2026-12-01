@@ -37335,6 +37335,62 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-27": [
+      {
+        "title": "💎 泡泡玛特更新",
+        "type": "brand",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": "PetiTEEN毛绒公仔 12月3日22:00线上发售"
+      },
+      {
+        "title": "💎 HYBE_MERCH更新",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": "SNOW with MINITEEN 全球快闪店日程"
+      },
+      {
+        "title": "🦌 INS更新「Golden moments with FOPE」",
+        "type": "ins",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 [HOSHI TAMTAM] 行李箱里洗发水爆炸的那一天",
+        "type": "official",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐶 UNOVE更新",
+        "type": "brand",
+        "members": [
+          "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 L'Officiel Japan更新",
+        "type": "magazine",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -37343,5 +37399,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T11:00:31.912Z"
+  "updatedAt": "2026-12-01T11:05:18.821Z"
 }
