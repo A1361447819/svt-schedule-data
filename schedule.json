@@ -35236,7 +35236,7 @@
       },
       {
         "title": "🐸 W中文版更新「后台直击｜黄金时代的风华，来自每一个鲜活的TA们」",
-        "type": "magazine",
+        "type": "other",
         "members": [
           "the8"
         ],
@@ -35262,7 +35262,7 @@
         "note": ""
       },
       {
-        "title": "🐸 INS更新「🖤」",
+        "title": "🐸 INS更新",
         "type": "ins",
         "members": [
           "the8"
@@ -35271,7 +35271,7 @@
         "note": ""
       },
       {
-        "title": "🐸 微博更新「🖤」",
+        "title": "🐸 微博更新",
         "type": "weibo",
         "members": [
           "the8"
@@ -35280,7 +35280,7 @@
         "note": ""
       },
       {
-        "title": "🐸 WVS更新「📸」",
+        "title": "🐸 WVS更新",
         "type": "wvs",
         "members": [
           "the8"
@@ -35305,15 +35305,6 @@
           "dk"
         ],
         "time": "",
-        "note": ""
-      },
-      {
-        "title": "🦦 《AUTOMATIC》",
-        "type": "musicrelease",
-        "members": [
-          "dino"
-        ],
-        "time": "17:00",
         "note": ""
       },
       {
@@ -35481,5 +35472,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T02:13:57.833Z"
+  "updatedAt": "2026-12-01T02:15:02.868Z"
 }
