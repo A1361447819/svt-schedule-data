@@ -36151,6 +36151,15 @@
         "note": ""
       },
       {
+        "title": "💎 SEVENTEEN 2027 SEASON'S GREETINGS Visualizer 🐕🌱",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": "预售 2026.11.20；发行 2026.12.9"
+      },
+      {
         "title": "🍒 BOSS更新",
         "type": "brand",
         "members": [
@@ -36242,6 +36251,92 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-19": [
+      {
+        "title": "💎 HYBE_MERCH更新",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "💎 SEVENTEEN 2027 SEASON'S GREETINGS 预售指南",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": "预售 2026.11.20 10:00 起"
+      },
+      {
+        "title": "🐰🦌 《Madame Figaro Japon》画报采访",
+        "type": "magazine",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 金浦机场出发 前往日本",
+        "type": "airport",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 仁川机场到达",
+        "type": "airport",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 WVS更新「要度过美好的一天哦~♡」",
+        "type": "wvs",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 INS STORY更新",
+        "type": "ins",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 WVS更新「DK & JEONGHAN'S \"NO-CLUE\" TRIP EP.1 Preview Cuts」",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 [INSIDE SEVENTEEN] 2026 DINOXPicheolin [吉BOARD SHOW] BEHIND #3",
+        "type": "official",
+        "members": [
+          "dino"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -36250,5 +36345,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T07:10:17.479Z"
+  "updatedAt": "2026-12-01T07:22:35.134Z"
 }
