@@ -5268,6 +5268,15 @@
     ],
     "2026-11-22": [
       {
+        "title": "🍒 WVS更新「弟弟生日快乐~~ 天气冷了 小心别感冒」",
+        "type": "wvs",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐰🦌 JxJ JOURNEY INTO [DREAMING] 日本",
         "type": "concert",
         "members": [
@@ -5278,6 +5287,42 @@
         "note": "BELLUNA DOME"
       },
       {
+        "title": "🐰 WVS更新「我会永远陪在克拉们身边的 永远哦」",
+        "type": "wvs",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦌 WVS更新「Woozi生日啦啊啊 生日快乐呀呀呀」",
+        "type": "wvs",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 WVS更新「我们知勋生日快乐!!!!!!!」",
+        "type": "wvs",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 WVS更新「李知勋尼~ 生快生快」",
+        "type": "wvs",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🍚 李知勋 生日",
         "type": "birthday",
         "members": [
@@ -5285,6 +5330,60 @@
         ],
         "time": "",
         "note": "생일 축하해요!"
+      },
+      {
+        "title": "🍚 WVS更新「我们说好了哦」",
+        "type": "wvs",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍚 Happy WOOZI's Day",
+        "type": "official",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸 WVS更新「生日快乐哟」",
+        "type": "wvs",
+        "members": [
+          "the8"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ WVS更新「Wooza生日快乐」",
+        "type": "wvs",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 WVS更新「我们Woozi哥生日快乐呀」",
+        "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 WVS更新「Woozi哥!! 真心祝你生日快乐呀呀呀」",
+        "type": "wvs",
+        "members": [
+          "dino"
+        ],
+        "time": "",
+        "note": ""
       }
     ],
     "2026-02-18": [
@@ -30331,6 +30430,62 @@
         ],
         "time": "",
         "note": "BELLUNA DOME"
+      },
+      {
+        "title": "🐰🦌 [17'S] JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN in BELLUNA DOME Day 1",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "场馆 BELLUNA DOME"
+      },
+      {
+        "title": "🐰🦌 madamefigaro_jp更新",
+        "type": "media",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 芭妮兰更新",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️ WVS更新「真心感谢大家」",
+        "type": "wvs",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 TVING更新",
+        "type": "variety",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 《L'OFFICIEL JAPAN》WINTER 2026号数字版封面",
+        "type": "magazine",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": "11月28日发行，香港版/新加坡版12月1日"
       }
     ],
     "2026-12-11": [
@@ -36602,5 +36757,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T07:32:08.044Z"
+  "updatedAt": "2026-12-01T10:34:10.305Z"
 }
