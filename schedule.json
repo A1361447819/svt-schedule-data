@@ -5305,7 +5305,7 @@
         "note": ""
       },
       {
-        "title": "🐰🦌 TikTok更新",
+        "title": "🐰🦌 TikTok更新 ①",
         "type": "tiktok",
         "members": [
           "jeonghan",
@@ -5317,6 +5317,16 @@
       {
         "title": "🐰🦌 madameFIGARO_jp更新",
         "type": "magazine",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新 ②",
+        "type": "tiktok",
         "members": [
           "jeonghan",
           "joshua"
@@ -5462,6 +5472,15 @@
       {
         "title": "🍊 WVS更新「很想我们克拉们 真的 真的..!!」",
         "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 [17'S 胜宽] #新人教练金软景2",
+        "type": "official",
         "members": [
           "seungkwan"
         ],
@@ -36841,6 +36860,110 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-11-23": [
+      {
+        "title": "💎 SEVENTEEN 2027 SEASON'S GREETINGS Meet Our Paw-some Friends",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 dailyfashion_news更新",
+        "type": "media",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 数字单曲《Afterglow》发行预告",
+        "type": "official",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "与山田凉介合作，12月13日23:00发行"
+      },
+      {
+        "title": "🐰🦌 TikTok更新",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - HONG KONG 演出售票指南",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "会员优先售票12月8日，普通售票12月10日起"
+      },
+      {
+        "title": "🐰🦌 『JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN』追加公演决定",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "2027年1月13日、14日 神奈川 K-Arena横滨"
+      },
+      {
+        "title": "🦌 金浦机场到达",
+        "type": "airport",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 [HOSHI TAMTAM] Weekly Hoshi #61",
+        "type": "official",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍚 入选2026亚太U30杰出青年领袖榜单",
+        "type": "media",
+        "members": [
+          "woozi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 DINO 'LIKE IT' Performance Rehearsal",
+        "type": "official",
+        "members": [
+          "dino"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 [DINOLOGY] Coming Soon",
+        "type": "official",
+        "members": [
+          "dino"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -36849,5 +36972,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T10:40:23.066Z"
+  "updatedAt": "2026-12-01T10:45:06.695Z"
 }
