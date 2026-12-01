@@ -33010,6 +33010,24 @@
     ],
     "2026-11-13": [
       {
+        "title": "💎 HYBE_MERCH更新",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 RIMOWA更新",
+        "type": "brand",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐰🦌 JxJ 1st Mini Album《DREAMSCAPE》北京线下签名会",
         "type": "collab",
         "members": [
@@ -33026,6 +33044,71 @@
           "jeonghan"
         ],
         "time": "16:00",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 金浦机场出发 前往北京",
+        "type": "airport",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 恩雅音乐更新",
+        "type": "brand",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 芭妮兰更新",
+        "type": "brand",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 官推更新 [17'S 净汉] #惠's Club",
+        "type": "official",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 仁川机场到达",
+        "type": "airport",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 Tving更新「这一季也拜托你啦! 红枣呀♥」",
+        "type": "variety",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 圭贤更新",
+        "type": "other",
+        "members": [
+          "dino"
+        ],
+        "time": "",
         "note": ""
       }
     ],
@@ -35383,6 +35466,15 @@
         "note": ""
       },
       {
+        "title": "🐰 Audible更新",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🦌 恩雅音乐更新",
         "type": "brand",
         "members": [
@@ -35731,5 +35823,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T06:40:35.423Z"
+  "updatedAt": "2026-12-01T06:49:00.377Z"
 }
