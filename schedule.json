@@ -33051,7 +33051,7 @@
       },
       {
         "title": "🐰🦌 STAN:A更新「[先公开] 净汉坚称的Joshua官方定位是?」",
-        "type": "media",
+        "type": "variety",
         "members": [
           "jeonghan",
           "joshua"
@@ -33165,17 +33165,7 @@
         "note": ""
       },
       {
-        "title": "🐰🦌 MCD幕后花絮 提到了小灿送的应援咖啡车～",
-        "type": "other",
-        "members": [
-          "jeonghan",
-          "joshua"
-        ],
-        "time": "",
-        "note": ""
-      },
-      {
-        "title": "🐰🦌 MCD幕后花絮 哈特哈特🫶🏻",
+        "title": "🐰🦌 MCD幕后花絮",
         "type": "other",
         "members": [
           "jeonghan",
@@ -33213,7 +33203,7 @@
       },
       {
         "title": "🐸 W中文版更新「探索未知，徐明浩永远在路上」",
-        "type": "magazine",
+        "type": "media",
         "members": [
           "the8"
         ],
@@ -35076,7 +35066,7 @@
       },
       {
         "title": "🐸 W中文版更新「W GALA双城记·中国澳门」🖤",
-        "type": "magazine",
+        "type": "media",
         "members": [
           "the8"
         ],
@@ -35234,7 +35224,7 @@
       },
       {
         "title": "🐸 W中文版更新「后台直击｜黄金时代的风华，来自每一个鲜活的TA们」",
-        "type": "other",
+        "type": "media",
         "members": [
           "the8"
         ],
@@ -35470,5 +35460,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T02:28:25.738Z"
+  "updatedAt": "2026-12-01T02:37:57.228Z"
 }
