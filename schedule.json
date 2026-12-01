@@ -35381,11 +35381,50 @@
     ],
     "2026-11-14": [
       {
+        "title": "🍒 仁川机场到达",
+        "type": "airport",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐰🦌 JxJ 1st Mini Album《DREAMSCAPE》北京线下签名会",
         "type": "collab",
         "members": [
           "jeonghan",
           "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 直播",
+        "type": "vlive",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "小红书直播"
+      },
+      {
+        "title": "🐰🦌 JEONGHAN X JOSHUA (SEVENTEEN) 'DREAMSCAPE' Recording BEHIND THE SCENES",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 \"NO-CLUE\" TRIP EP1",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
         ],
         "time": "",
         "note": ""
@@ -35823,5 +35862,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T06:49:00.377Z"
+  "updatedAt": "2026-12-01T06:52:23.788Z"
 }
