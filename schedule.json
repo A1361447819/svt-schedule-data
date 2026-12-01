@@ -36119,6 +36119,80 @@
         ],
         "time": "11:00",
         "note": ""
+      },
+      {
+        "title": "🐰 十五夜更新",
+        "type": "variety",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "12月7日18:00直播 罗英锡 VS 尹净汉"
+      },
+      {
+        "title": "🐰⚔️ DK & JEONGHAN'S \"NO-CLUE\" TRIP EP.2",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "dk"
+        ],
+        "time": "19:00",
+        "note": ""
+      },
+      {
+        "title": "🐰⚔️ DK & JEONGHAN'S \"NO-CLUE\" TRIP EP.2 Preview Cuts",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 audibleJP更新",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 amazonmusicjp更新",
+        "type": "media",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰 INS STORY更新",
+        "type": "ins",
+        "members": [
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐱 WVS更新",
+        "type": "wvs",
+        "members": [
+          "jun"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 TVING更新",
+        "type": "variety",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
       }
     ],
     "2026-11-15": [
@@ -37269,5 +37343,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T10:55:49.042Z"
+  "updatedAt": "2026-12-01T11:00:31.912Z"
 }
