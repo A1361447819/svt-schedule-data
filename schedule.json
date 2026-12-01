@@ -34905,15 +34905,6 @@
     ],
     "2026-11-06": [
       {
-        "title": "🍒 RIMOWA香港活动预告",
-        "type": "brand",
-        "members": [
-          "scoups"
-        ],
-        "time": "",
-        "note": ""
-      },
-      {
         "title": "🐰🦌 STAN:A JxJ回归幕后花絮",
         "type": "media",
         "members": [
@@ -34933,7 +34924,7 @@
         "note": ""
       },
       {
-        "title": "🐰 sw19更新「✨」",
+        "title": "🐰 sw19更新",
         "type": "brand",
         "members": [
           "jeonghan"
@@ -34988,7 +34979,7 @@
         "note": ""
       },
       {
-        "title": "🦌 Vogue Korea更新「克拉岛舞蹈挑战幕后」",
+        "title": "🦌 Vogue Korea更新采访",
         "type": "magazine",
         "members": [
           "joshua"
@@ -35460,5 +35451,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T02:37:57.228Z"
+  "updatedAt": "2026-12-01T02:42:50.166Z"
 }
