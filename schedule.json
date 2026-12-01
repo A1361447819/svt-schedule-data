@@ -35854,6 +35854,56 @@
         "time": "11:00",
         "note": ""
       }
+    ],
+    "2026-11-15": [
+      {
+        "title": "🐰🦌 仁川机场到达",
+        "type": "airport",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐸🐻‍❄️ tkatwigs更新",
+        "type": "other",
+        "members": [
+          "the8",
+          "vernon"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐶 [MIN9YU:ON] 一碗搞定 | 塔可 | 只有优点的塔可",
+        "type": "official",
+        "members": [
+          "mingyu"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 WVS更新「克拉们过得好吗 我是第3周训练兵夫胜宽」",
+        "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -35862,5 +35912,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-01T06:52:23.788Z"
+  "updatedAt": "2026-12-01T06:56:26.202Z"
 }
