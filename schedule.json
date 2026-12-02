@@ -37967,6 +37967,133 @@
         "time": "",
         "note": ""
       }
+    ],
+    "2026-10-28": [
+      {
+        "title": "💎 [17'S] <WHO ARE YOU?>",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "💎 [GGOYO-ILER] EP164",
+        "type": "official",
+        "members": [
+          "all"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍒 ongredients更新",
+        "type": "brand",
+        "members": [
+          "scoups"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 《Marie Claire》Special Pop Edition双人画报 ①",
+        "type": "magazine",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 《Marie Claire》Special Pop Edition双人画报 ②",
+        "type": "magazine",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 [17contact] DREAMSCAPE Behind",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 人气歌谣更新",
+        "type": "other",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 [17ehind] DREAMSCAPE Behind",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 Pinterest更新",
+        "type": "other",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 Sana的冰箱采访预告",
+        "type": "variety",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": "10月29日公开"
+      },
+      {
+        "title": "⚔️🐰 NO-CLUE TRIP Official Photo",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": "11月2日12:00公告 11月3日预售"
+      },
+      {
+        "title": "⚔️ brothersspace更新",
+        "type": "brand",
+        "members": [
+          "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐻‍❄️ n.a.y.e.o.n.k更新",
+        "type": "other",
+        "members": [
+          "vernon"
+        ],
+        "time": "",
+        "note": ""
+      }
     ]
   },
   "customTypes": {},
@@ -37975,5 +38102,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-02T02:11:17.735Z"
+  "updatedAt": "2026-12-02T02:24:27.470Z"
 }
