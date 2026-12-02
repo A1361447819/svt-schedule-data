@@ -22224,11 +22224,38 @@
     ],
     "2026-10-26": [
       {
+        "title": "🦌 Tom Ford beauty更新",
+        "type": "brand",
+        "members": [
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐯 [HOSHI TAMTAM] Weekly Hoshi #57",
+        "type": "official",
+        "members": [
+          "hoshi"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🍊🦦 陆军军乐兵入伍",
         "type": "other",
         "members": [
           "seungkwan",
           "dino"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 1998_suji_ya更新",
+        "type": "other",
+        "members": [
+          "seungkwan"
         ],
         "time": "",
         "note": ""
@@ -33833,6 +33860,46 @@
         "note": ""
       },
       {
+        "title": "🐰🦌 [Choreography Video] 12 o'clock",
+        "type": "official",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新 ①",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新 ②",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🐰🦌 TikTok更新 ③",
+        "type": "tiktok",
+        "members": [
+          "jeonghan",
+          "joshua"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
         "title": "🐱 XCSS更新",
         "type": "official",
         "members": [
@@ -33873,6 +33940,43 @@
         "type": "wvs",
         "members": [
           "dk"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "⚔️🐰 《没有标准答案的旅行》Coming Soon",
+        "type": "official",
+        "members": [
+          "dk",
+          "jeonghan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 直播",
+        "type": "vlive",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🍊 WVS更新「再过10分钟我就开直播」",
+        "type": "wvs",
+        "members": [
+          "seungkwan"
+        ],
+        "time": "",
+        "note": ""
+      },
+      {
+        "title": "🦦 直播",
+        "type": "vlive",
+        "members": [
+          "dino"
         ],
         "time": "",
         "note": ""
@@ -37758,5 +37862,5 @@
     "url": "https://xn--vduyey89e.com/v1",
     "model": "[反重力次]gemini-3.1-flash-lite"
   },
-  "updatedAt": "2026-12-02T01:32:24.212Z"
+  "updatedAt": "2026-12-02T01:58:46.236Z"
 }
